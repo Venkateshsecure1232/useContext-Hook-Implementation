@@ -1,0 +1,1 @@
+import Component3 from './Component3';export default ()=> <div><h3>Component2</h3><Component3/></div>;
